@@ -68,7 +68,7 @@ Aplicación web musical desarrollada en equipo como trabajo práctico final de l
 
 ## 📫 Contacto
 
-- [LinkedIn](https://www.linkedin.com/in/diego-martin-balbuena-142659207/)
+- [LinkedIn](https://www.linkedin.com/in/diego-martin-balbuena/)
 - [GitHub](https://github.com/Diego-Balbuena)
 
 ---
